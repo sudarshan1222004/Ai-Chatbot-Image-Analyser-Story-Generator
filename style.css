@@ -1,0 +1,35 @@
+body {
+    font-family: 'Roboto Mono', monospace;
+    background-color: #0d1117;
+    background-image: radial-gradient(#1f2e4a 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px #1f2e4a; }
+    50% { box-shadow: 0 0 20px #2a416b; }
+    100% { box-shadow: 0 0 5px #1f2e4a; }
+}
+
+.chat-bubble {
+    animation: fadeIn 0.3s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.chat-input:focus {
+    animation: glow 1.5s infinite;
+}
+
+.send-btn:hover {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
